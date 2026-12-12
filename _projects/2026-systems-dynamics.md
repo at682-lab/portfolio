@@ -1,7 +1,6 @@
 ---
 layout: project
 title: Operation B.I.C.Y.C.L.E (Butt Impact Cushioning and Your Comfort: Let's Engineer) 
-Mission: Surviving the bumps
 description: Exploring a system of interest, being a bicycle
 technologies:
   - N/A
