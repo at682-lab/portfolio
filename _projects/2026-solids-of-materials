@@ -1,0 +1,97 @@
+---
+layout: project
+title: Horizontal Indicating Torque Wrench Design Project
+description: Designing a Torque Wench that Has a deflection of 1 inch, factor of safety of 2 for yield/brittle failure, factor of safety of 2 for crack growth, and a fatigue factor of safety of 1.5
+technologies:
+  - AutoCad 2027, Granta EducPack 2026 RI, MATLAB, Granta WorkBench
+featured: false   # change to true to always show this project on your home page
+image: /assets/images/Improve_CAD_2.png
+imagealt: My Improved Torque Wrnch CAD Design
+---
+
+5.1 The Baseline Design
+5.1.1 Results
+1. Results from hand calculation of base design showing maximum normal stress (any-
+where) and deflection of the load point.
+
+Hand Calculation
+Maximum Normal Stress (anywhere): 35.56 psi
+Deflection of Load Points: 0.421 in
+
+FEM Caclulations
+Maximum Normal Stress (anywhere): 120.430 ksi
+Deflection of Load Points: 0.46466 in
+
+2. Results from FEM calculation of base design. From the FEM find the maximum normal
+stress (anywhere) and deflection of the load point.
+5.1.2 Questions
+1. How do the FEM and hand calculated maximum normal stresses compare? If they
+differ significantly, why?
+
+The normal stresses have a significant difference with a percentage difference of 239%. It makes sense as around the drive connection is where the FEM gets its local stress concentrations. In our hand calculations, we calculate bending stress along the handle, simplifying beam theory.  
+ 
+2. How do the FEM and hand calculated displacements compare? If they differ, why?
+
+The displacement values are similar with a percent difference of 10%. They differ as the hand calculations make use of simplified beam theory, while the FEM used boundary conditions and applies three dimensional thinking. The values are still pretty similar.
+
+5.2 Your Design
+5.2.1 Results
+1. Image(s) of CAD model. Must show all key dimensions.
+
+![Improve_CAD_2](/assets/images/Improve_CAD_2.png)
+
+2. Describe material used and its relevant mechanical properties.
+
+The material I have chosen is Ti-6Al-7Nb with a handle length of 16 in, handle length of 1 in, handle thickness of 0.25 in and an applies torque of 600 in-lbf. The material was chosen because it has great strength, fatigue resistance and toughness. The Young Modulus is rather high, but the geometry I have chosen meets all tests cases. The deflection is 1.271 in. The yield SF is 2.26. The fatigue SF is 1.67 and the fracture SF is 2.7.
+
+Density: 0.163 lb/(in^3)
+Young's Modulus: 14.5 Mpsi
+Yield Strength: 130 ksi
+Fatigue Strength: 96 ksi
+Fracture Toughness: 61.9 ksi√in
+Cost: 15.6 USD/LB
+Poisson's Ratio: 0.36
+
+The material will not suffer permanent deformation from people using it and cracks will not easily grow. It can handle a repeated amount of load whilst being used as well.
+
+3. Diagram communicating how loads and boundary conditions were applied to your FEM
+model.
+
+N/A
+
+4. Contour plot of maximum normal stress from FEM
+
+N/A
+
+5. Summarize results from FEM calculation showing maximum normal stress (anywhere)
+and load point deflection
+
+N/A
+
+6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
+resistance of your design.
+
+The weight of design is 0.652 lb. It is $15.60 which is a big cost, but it is recylcable and you will likely never need to get another one ever again. As for corrosion resistance, it is slightly succeptable.
+5
+5.2.2 Reflection
+This design would clearly be just a first step. A lot of other factors would come into the
+process and a lot to know. Address the questions below with a few lines for each question.
+1. What other environmental, economic, safety or aesthetic factors would you consider in
+a design that you were going to manufacture and sell?
+
+I would consider if it could be a functional recycle candidate, how much energy it takes to produce the material, how many elements it takes to make the material and the byproducts that are produced. I would also have to make sure it's appealing to the eye and the user. I am aware that it is thin and may be uncomfortable to hold. Perhaps adding a grip around the handle would be nice.
+
+2. What additional information, knowledge and skills would you need to acquire to fully
+design, cost and manufacture such a torque wrench?
+
+3. Beyond Google searching and AI queries, and if your job depended on it, how would
+you go about acquiring the requisite knowledge and skills and where might you find
+needed information?
+
+I would network. Your network is your network. Consider the people you surround yourself with and how many opportunities you can have to gain knowledge and experience. You may not know a guy, but you might know a guy who knows a guy who knows a guy. Doing your own personal projects is extremely helpful as well, showing that you care about what you do
+
+4. As you consider the above questions, why do you think that lifelong learning is es-
+sential for engineers? How do you envision yourself approaching continuous learning
+throughout your career?
+
+We are only human. We all make mistakes, and in engineering, a mistake could be the difference between a bridge being structually sound and becoming the next news headline for mass casualities. We owe it to ourselves and the people that we're helping to give everything we make our best effort, not because it is a moral responsibility, but because their is joy in learning and furthering your knowledge about the world you live in. 
